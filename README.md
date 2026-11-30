@@ -7,7 +7,12 @@ Code examples, n8n workflow templates and step-by-step guides for the Actors tha
 | Folder | Actor | What the example does |
 |---|---|---|
 | [aliexpress-search](aliexpress-search/) | [AliExpress Search Scraper](https://apify.com/avakode/aliexpress-search) | Reads the search results for two search words and saves title, price and orders sold of each product. |
+| [brand-ads-all-libraries](brand-ads-all-libraries/) | [Brand Ads All Libraries](https://apify.com/avakode/brand-ads-all-libraries) | Collects the ads of two brands from the Meta, Microsoft and Pinterest ad libraries into one table. |
+| [competitor-ads-monitor](competitor-ads-monitor/) | [Competitor Ads Monitor](https://apify.com/avakode/competitor-ads-monitor) | Watches one advertiser on the Meta Ad Library and one on Pinterest and reports the changes in their ads since the last run. |
 | [dice-jobs](dice-jobs/) | [Dice Jobs Scraper](https://apify.com/avakode/dice-jobs) | Collects remote jobs for one search word, posted in the last seven days. |
+| [meta-ad-library-advertiser](meta-ad-library-advertiser/) | [Meta Ad Library Advertiser](https://apify.com/avakode/meta-ad-library-advertiser) | Reads the ads that one Facebook page runs now in the Meta Ad Library. |
+| [meta-ad-library-batch](meta-ad-library-batch/) | [Meta Ad Library Batch](https://apify.com/avakode/meta-ad-library-batch) | Collects the ads of a brand, a website domain and a Facebook page from the Meta Ad Library into one table. |
+| [meta-ad-library-search](meta-ad-library-search/) | [Meta Ad Library Search](https://apify.com/avakode/meta-ad-library-search) | Finds the ads that run for one search term in the Meta Ad Library. |
 | [telegram-channel-posts](telegram-channel-posts/) | [Telegram Channel Posts Scraper](https://apify.com/avakode/telegram-channel-posts) | Exports the latest posts of a public channel. |
 | [telegram-channel-search](telegram-channel-search/) | [Telegram Channel Search Scraper](https://apify.com/avakode/telegram-channel-search) | Finds the posts with a keyword in two public channels. |
 | [threads-posts](threads-posts/) | [Threads Posts Scraper](https://apify.com/avakode/threads-posts) | Reads the latest public posts of one Threads account with text, date and counts. |
@@ -19,7 +24,12 @@ Code examples, n8n workflow templates and step-by-step guides for the Actors tha
 Each guide walks through one task: the fields of a record, a run in Apify Console, the same run from Python, repeated runs and the limits of the Actor.
 
 - [How to compare AliExpress prices and orders sold by search word](aliexpress-search/guide.md)
+- [How to collect brand ads from Meta, Microsoft and Pinterest](brand-ads-all-libraries/guide.md)
+- [How to get alerts when competitors change their ads](competitor-ads-monitor/guide.md)
 - [How to find remote Python jobs on Dice posted this week](dice-jobs/guide.md)
+- [How to read the ads a Facebook page runs in the Meta Ad Library](meta-ad-library-advertiser/guide.md)
+- [How to collect Meta ads of many brands in one table](meta-ad-library-batch/guide.md)
+- [How to find ads for a keyword in the Meta Ad Library](meta-ad-library-search/guide.md)
 - [How to export the latest posts of a public Telegram channel](telegram-channel-posts/guide.md)
 - [How to find Telegram posts by keyword in public channels](telegram-channel-search/guide.md)
 - [How to track the latest public posts of a Threads account](threads-posts/guide.md)

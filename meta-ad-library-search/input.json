@@ -1,0 +1,13 @@
+{
+  "queries": ["running shoes"],
+  "libraryUrls": [],
+  "country": "US",
+  "adType": "all",
+  "activeStatus": "active",
+  "mediaType": "all",
+  "exactPhrase": false,
+  "startDate": "",
+  "endDate": "",
+  "maxResultsPerQuery": 0,
+  "maxResults": 100
+}

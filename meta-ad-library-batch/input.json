@@ -1,0 +1,12 @@
+{
+  "inputs": ["Allbirds", "glossier.com", "https://www.facebook.com/nike/"],
+  "country": "US",
+  "adType": "all",
+  "activeStatus": "active",
+  "mediaType": "all",
+  "exactPhrase": false,
+  "startDate": "",
+  "endDate": "",
+  "maxResultsPerInput": 30,
+  "maxResults": 300
+}

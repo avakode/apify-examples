@@ -1,0 +1,7 @@
+{
+  "brands": ["Allbirds", "Tabja"],
+  "libraries": ["meta", "microsoft", "pinterest"],
+  "countries": ["FR", "DE"],
+  "maxAdsPerBrand": 30,
+  "maxResults": 100
+}

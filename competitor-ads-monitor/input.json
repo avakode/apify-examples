@@ -1,0 +1,11 @@
+{
+  "metaPages": ["https://www.facebook.com/nike/"],
+  "metaCountry": "ALL",
+  "microsoftAdvertiserIds": [],
+  "pinterestAdvertisers": ["Tabja"],
+  "pinterestCountries": ["FR"],
+  "maxPagesPerAdvertiser": 10,
+  "reportExistingOnFirstRun": true,
+  "monitorName": "example",
+  "maxResults": 1000
+}

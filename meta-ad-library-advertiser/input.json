@@ -1,0 +1,12 @@
+{
+  "pages": ["https://www.facebook.com/nike/"],
+  "onlyChanges": false,
+  "country": "ALL",
+  "adType": "all",
+  "activeStatus": "active",
+  "mediaType": "all",
+  "startDate": "",
+  "endDate": "",
+  "maxResultsPerPage": 0,
+  "maxResults": 100
+}
