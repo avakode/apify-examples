@@ -1,6 +1,6 @@
-# Meta Ad Library Search: code example
+# Facebook Ad Library Scraper: code example
 
-This example starts the Meta Ad Library Search Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
+This example starts the Facebook Ad Library Scraper Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
 
 The job is set in `input.json`. It searches the public Meta Ad Library for the search term in the file, among ads running now in the US, with any ad type and media type, and at most 100 records. Change the term, the country or the other fields to fit your own job.
 

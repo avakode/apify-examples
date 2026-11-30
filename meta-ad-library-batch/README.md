@@ -1,6 +1,6 @@
-# Meta Ad Library Batch: code example
+# Meta Ad Library Scraper: code example
 
-This example starts the Meta Ad Library Batch Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
+This example starts the Meta Ad Library Scraper Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
 
 The job is set in `input.json`. It reads the ads running now in the country `US` for three lines: a brand name, a website domain and a Facebook page link. It asks for up to 30 ads per line and stops at 300 records. Change the list, the country or the other fields to fit your own job.
 

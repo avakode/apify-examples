@@ -6,7 +6,7 @@ Meta Ad Library ads for a keyword every day
 
 ## Description
 
-This template starts once a day, runs the Meta Ad Library Search Actor for one search term and keeps five main fields of each record: advertiser, ad text, landing page, start date and link. The Actor reads the public Ad Library search page as an anonymous visitor does and returns about 30 ads per search, the top of the list for broad searches, plus one summary record per search. Summary records pass through too, with the fields that do not apply to them empty. Add your own step after the last node to filter on `record_type`, to store the rows in a sheet or a database, or to send them to a chat.
+This template starts once a day, runs the Facebook Ad Library Scraper Actor for one search term and keeps five main fields of each record: advertiser, ad text, landing page, start date and link. The Actor reads the public Ad Library search page as an anonymous visitor does and returns about 30 ads per search, the top of the list for broad searches, plus one summary record per search. Summary records pass through too, with the fields that do not apply to them empty. Add your own step after the last node to filter on `record_type`, to store the rows in a sheet or a database, or to send them to a chat.
 
 ## Setup
 

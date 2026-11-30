@@ -6,7 +6,7 @@ Facebook page ads every day
 
 ## Description
 
-This template starts once a day, runs the Meta Ad Library Advertiser Actor for one Facebook page and keeps the main fields of every record: the record type, the page name, the ad text, the start date and the link. The Actor reads the list the public Meta Ad Library page shows when opened, about 30 ads per page, so for a large advertiser you get the top of the list. The records include one summary per page. The synchronous request waits up to 300 seconds; if a run is longer, reduce the input (fewer pages).
+This template starts once a day, runs the Facebook Page Ads Scraper Actor for one Facebook page and keeps the main fields of every record: the record type, the page name, the ad text, the start date and the link. The Actor reads the list the public Meta Ad Library page shows when opened, about 30 ads per page, so for a large advertiser you get the top of the list. The records include one summary per page. The synchronous request waits up to 300 seconds; if a run is longer, reduce the input (fewer pages).
 
 ## Setup
 

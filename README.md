@@ -7,12 +7,12 @@ Code examples, n8n workflow templates and step-by-step guides for the Actors tha
 | Folder | Actor | What the example does |
 |---|---|---|
 | [aliexpress-search](aliexpress-search/) | [AliExpress Search Scraper](https://apify.com/avakode/aliexpress-search) | Reads the search results for two search words and saves title, price and orders sold of each product. |
-| [brand-ads-all-libraries](brand-ads-all-libraries/) | [Brand Ads All Libraries](https://apify.com/avakode/brand-ads-all-libraries) | Collects the ads of two brands from the Meta, Microsoft and Pinterest ad libraries into one table. |
+| [brand-ads-all-libraries](brand-ads-all-libraries/) | [Brand Ads Scraper](https://apify.com/avakode/brand-ads-all-libraries) | Collects the ads of two brands from the Meta, Microsoft and Pinterest ad libraries into one table. |
 | [competitor-ads-monitor](competitor-ads-monitor/) | [Competitor Ads Monitor](https://apify.com/avakode/competitor-ads-monitor) | Watches one advertiser on the Meta Ad Library and one on Pinterest and reports the changes in their ads since the last run. |
 | [dice-jobs](dice-jobs/) | [Dice Jobs Scraper](https://apify.com/avakode/dice-jobs) | Collects remote jobs for one search word, posted in the last seven days. |
-| [meta-ad-library-advertiser](meta-ad-library-advertiser/) | [Meta Ad Library Advertiser](https://apify.com/avakode/meta-ad-library-advertiser) | Reads the ads that one Facebook page runs now in the Meta Ad Library. |
-| [meta-ad-library-batch](meta-ad-library-batch/) | [Meta Ad Library Batch](https://apify.com/avakode/meta-ad-library-batch) | Collects the ads of a brand, a website domain and a Facebook page from the Meta Ad Library into one table. |
-| [meta-ad-library-search](meta-ad-library-search/) | [Meta Ad Library Search](https://apify.com/avakode/meta-ad-library-search) | Finds the ads that run for one search term in the Meta Ad Library. |
+| [meta-ad-library-advertiser](meta-ad-library-advertiser/) | [Facebook Page Ads Scraper](https://apify.com/avakode/meta-ad-library-advertiser) | Reads the ads that one Facebook page runs now in the Meta Ad Library. |
+| [meta-ad-library-batch](meta-ad-library-batch/) | [Meta Ad Library Scraper](https://apify.com/avakode/meta-ad-library-batch) | Collects the ads of a brand, a website domain and a Facebook page from the Meta Ad Library into one table. |
+| [meta-ad-library-search](meta-ad-library-search/) | [Facebook Ad Library Scraper](https://apify.com/avakode/meta-ad-library-search) | Finds the ads that run for one search term in the Meta Ad Library. |
 | [telegram-channel-posts](telegram-channel-posts/) | [Telegram Channel Posts Scraper](https://apify.com/avakode/telegram-channel-posts) | Exports the latest posts of a public channel. |
 | [telegram-channel-search](telegram-channel-search/) | [Telegram Channel Search Scraper](https://apify.com/avakode/telegram-channel-search) | Finds the posts with a keyword in two public channels. |
 | [threads-posts](threads-posts/) | [Threads Posts Scraper](https://apify.com/avakode/threads-posts) | Reads the latest public posts of one Threads account with text, date and counts. |

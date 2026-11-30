@@ -6,7 +6,7 @@ Brand ads from three ad libraries every day
 
 ## Description
 
-This template starts once a day, runs the Brand Ads All Libraries Actor for one brand and keeps the main fields of every ad: library, advertiser, text, start date and link. The Actor reads the Meta, Microsoft and Pinterest ad libraries without any login and writes the ads in one record format. The template asks for one brand, Pinterest in one country and at most 30 results, because the node waits at most 300 seconds for the call; if a run takes longer, reduce the input to fewer targets. Add your own step after the last node to store the rows in a sheet or a database, or to send them to a chat.
+This template starts once a day, runs the Brand Ads Scraper Actor for one brand and keeps the main fields of every ad: library, advertiser, text, start date and link. The Actor reads the Meta, Microsoft and Pinterest ad libraries without any login and writes the ads in one record format. The template asks for one brand, Pinterest in one country and at most 30 results, because the node waits at most 300 seconds for the call; if a run takes longer, reduce the input to fewer targets. Add your own step after the last node to store the rows in a sheet or a database, or to send them to a chat.
 
 ## Setup
 

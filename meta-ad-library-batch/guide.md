@@ -4,7 +4,7 @@
 
 You follow the ads of several brands and do not want to open the Meta Ad Library for each.
 
-The Meta Ad Library Batch Actor takes a list of brand names, website domains and Facebook pages. It opens the Ad Library page of each line as an anonymous visitor, with one set of filters, and writes one dataset. The limit up front: each line gives about 30 ads, the list the page shows when opened; for a large advertiser, the top of the list.
+The Meta Ad Library Scraper Actor takes a list of brand names, website domains and Facebook pages. It opens the Ad Library page of each line as an anonymous visitor, with one set of filters, and writes one dataset. The limit up front: each line gives about 30 ads, the list the page shows when opened; for a large advertiser, the top of the list.
 
 ## What you get in each record
 

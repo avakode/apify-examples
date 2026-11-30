@@ -1,6 +1,6 @@
-# Brand Ads All Libraries: code example
+# Brand Ads Scraper: code example
 
-This example starts the Brand Ads All Libraries Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
+This example starts the Brand Ads Scraper Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
 
 The job is set in `input.json`. It reads the ads of two brands from the Meta, Microsoft and Pinterest ad libraries, with Pinterest in France and Germany, up to 30 ads per brand and library and at most 100 results in total. Change the brands, the libraries, the countries or the limits to fit your own job. The fields of the input are `brands`, `libraries`, `countries`, `maxAdsPerBrand` and `maxResults`.
 

@@ -1,6 +1,6 @@
-# Meta Ad Library Advertiser: code example
+# Facebook Page Ads Scraper: code example
 
-This example starts the Meta Ad Library Advertiser Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
+This example starts the Facebook Page Ads Scraper Actor from code, waits for the run to end, reads the records of the dataset, prints how many there are and shows three of them. It then saves all records to `results.json` in the folder of the script.
 
 The job is set in `input.json`. It reads the ads that one Facebook page runs now, as the public Meta Ad Library shows them, with the country set to `ALL`, any ad type and any media type, and at most 100 records. Change the page, the country, the status or the other fields to fit your own job, for example `pages`, `onlyChanges`, `country` and `maxResults`.
 

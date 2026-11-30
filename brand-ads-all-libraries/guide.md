@@ -4,7 +4,7 @@
 
 You want to see what a competitor or a client runs as ads without opening three ad libraries one by one, or to know which libraries show ads for a brand at all.
 
-The Brand Ads All Libraries Actor takes brands or website domains and reads three libraries without any login: the Meta Ad Library (Facebook and Instagram ads), the Microsoft Advertising Ad Library (ads shown on Bing in the EU and EEA) and the Pinterest Ads Repository. It writes one record per ad, with the same fields whatever the source.
+The Brand Ads Scraper Actor takes brands or website domains and reads three libraries without any login: the Meta Ad Library (Facebook and Instagram ads), the Microsoft Advertising Ad Library (ads shown on Bing in the EU and EEA) and the Pinterest Ads Repository. It writes one record per ad, with the same fields whatever the source.
 
 ## What you get in each record
 

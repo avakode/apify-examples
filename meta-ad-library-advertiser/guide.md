@@ -4,7 +4,7 @@
 
 You want to see which ads a brand runs now, without copying each ad by hand.
 
-The Meta Ad Library Advertiser Actor opens the public Meta Ad Library for each page you name, as an anonymous visitor, and returns one record per ad. The limit comes up front: it reads the list the page shows when opened, about 30 ads per page. For a large advertiser this is the top of the list.
+The Facebook Page Ads Scraper Actor opens the public Meta Ad Library for each page you name, as an anonymous visitor, and returns one record per ad. The limit comes up front: it reads the list the page shows when opened, about 30 ads per page. For a large advertiser this is the top of the list.
 
 ## What you get in each record
 

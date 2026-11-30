@@ -6,7 +6,7 @@ Meta ads of a brand every day
 
 ## Description
 
-This template starts once a day, runs the Meta Ad Library Batch Actor for one brand and keeps the main fields of every record: record type, the input line, advertiser, ad text and address. The Actor reads the public Meta Ad Library as an anonymous visitor and returns about 30 ads per input, the top of the list that the page shows. Each input also gives one summary record, and it counts in the results. The template asks for at most 10 ads per input and 20 records, because the node waits at most 300 seconds for the call. Add your own step after the last node to store the rows in a sheet or a database, or to send them to a chat.
+This template starts once a day, runs the Meta Ad Library Scraper Actor for one brand and keeps the main fields of every record: record type, the input line, advertiser, ad text and address. The Actor reads the public Meta Ad Library as an anonymous visitor and returns about 30 ads per input, the top of the list that the page shows. Each input also gives one summary record, and it counts in the results. The template asks for at most 10 ads per input and 20 records, because the node waits at most 300 seconds for the call. Add your own step after the last node to store the rows in a sheet or a database, or to send them to a chat.
 
 ## Setup
 

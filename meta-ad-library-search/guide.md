@@ -4,7 +4,7 @@
 
 You want to see which ads run for a keyword in a market, and who runs them.
 
-The Meta Ad Library Search Actor opens the public Ad Library search page for each search term, as an anonymous visitor would, and returns one record per ad. It needs no login, no Meta developer token and no cookies. The limit comes up front: about 30 ads per search, the list the page shows when it is opened, which for broad searches is the top of the list, not every ad.
+The Facebook Ad Library Scraper Actor opens the public Ad Library search page for each search term, as an anonymous visitor would, and returns one record per ad. It needs no login, no Meta developer token and no cookies. The limit comes up front: about 30 ads per search, the list the page shows when it is opened, which for broad searches is the top of the list, not every ad.
 
 ## What you get in each record
 
